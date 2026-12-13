@@ -16,3 +16,14 @@
 
 📬 **联系我 / Follow me**：
 - X (Twitter): [@Chaolzyy](https://x.com/Chaolzyy)
+
+---
+
+### 🧰 开源小工具（零依赖 Python）
+
+围绕这套自建栈顺手做的小工具，拿来就能用：
+
+- 🩺 **[estate-doctor](https://github.com/chaofrcode/estate-doctor)** — 一条命令给自建栈做健康检查：端口、HTTP、TLS 证书到期、出口 IP
+- 🔍 **[ip-purity](https://github.com/chaofrcode/ip-purity)** — 查出口 IP 纯净度：住宅 IP 还是机房 IP，会不会被平台标记
+- 🔗 **[vless-link](https://github.com/chaofrcode/vless-link)** — 解析 / 校验 / 生成 VLESS + REALITY 链接，提前抓出缺失和写错的参数
+- ⚡ **[clash-node-check](https://github.com/chaofrcode/clash-node-check)** — 批量测 Clash 配置里所有节点的延迟，死节点一眼看到
