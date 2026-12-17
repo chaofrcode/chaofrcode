@@ -15,7 +15,10 @@
 * **Focus**: 极客效率自动化、零成本 AI 基建、抗封锁与抗量子加密
 
 📬 **联系我 / Follow me**：
-- X (Twitter): [@Chaolzyy](https://x.com/Chaolzyy)
+- X (Twitter): [@Chaolzzy](https://x.com/Chaolzzy)
+- YouTube: [Pipa工具实测](https://www.youtube.com/@PipaTools) — AI 工具真装真测，翻车也如实发
+  - EP1 [我把电脑交给AI操作了一周](https://youtu.be/qGbZrG8Kkv4)
+  - EP2 [6.9万星AnythingLLM真装实测：我卡在安装第一步](https://youtu.be/gGeCyWJHsJ0)
 
 ---
 
