@@ -19,6 +19,9 @@
 - YouTube: [Pipa工具实测](https://www.youtube.com/@PipaTools) — AI 工具真装真测，翻车也如实发
   - EP1 [我把电脑交给AI操作了一周](https://youtu.be/qGbZrG8Kkv4)
   - EP2 [6.9万星AnythingLLM真装实测：我卡在安装第一步](https://youtu.be/gGeCyWJHsJ0)
+  - EP3 [免费API官方实测：Google一天20次还绑卡，Cloudflare真跑通](https://youtu.be/SyliM8u6KG0)
+  - EP4 [国际卡绑微信支付宝：200元一过，3%全额收](https://youtu.be/IAAZ2R_T2DQ)
+  - EP5 [Chrome DevTools MCP实测：AI自己开Chrome查报错，不用我截图了](https://youtu.be/uSpHSbDHpRY)
 
 ---
 
