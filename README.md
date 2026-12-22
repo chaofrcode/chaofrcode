@@ -22,6 +22,7 @@
   - EP3 [免费API官方实测：Google一天20次还绑卡，Cloudflare真跑通](https://youtu.be/SyliM8u6KG0)
   - EP4 [国际卡绑微信支付宝：200元一过，3%全额收](https://youtu.be/IAAZ2R_T2DQ)
   - EP5 [Chrome DevTools MCP实测：AI自己开Chrome查报错，不用我截图了](https://youtu.be/uSpHSbDHpRY)
+  - EP6 [HyperFrames实测：本地免费做视频片头，不要水印不要 key](https://youtu.be/_RiMZP0wTJA)
 
 ---
 
@@ -35,6 +36,7 @@
 | 🔍 [ip-purity](https://github.com/chaofrcode/ip-purity) | 查出口 IP 纯净度：住宅 IP 还是机房 IP，会不会被平台标记 |
 | 🔗 [vless-link](https://github.com/chaofrcode/vless-link) | 解析 / 校验 / 生成 VLESS + REALITY 链接，提前抓出缺失和写错的参数 |
 | ⚡ [clash-node-check](https://github.com/chaofrcode/clash-node-check) | 批量测 Clash 配置里所有节点的延迟，死节点一眼看到 |
+| 🔑 [freeapi-doctor](https://github.com/chaofrcode/freeapi-doctor) | 用官方只读接口查免费 API key 还活不活，key 只从环境变量读、全程打码 |
 
 全部 MIT 开源，欢迎拿去用，也欢迎提 issue。
 
